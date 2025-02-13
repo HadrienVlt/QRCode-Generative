@@ -1,7 +1,6 @@
 import './App.css';
 import React from 'react';
-import Navbar from './component/Navbar.js';
-import Footer from './component/Footer.js';
+import { Navbar, Footer } from './component/index.js';
 
 
 
@@ -9,7 +8,7 @@ function App() {
   return (
     <div className="App">
         <Navbar />
-        <header>Exchange Swap | AI Cryptocurrencies</header>
+        <h1>Exchange Swap | Cryptocurrencies</h1>
         <Footer />
     </div>
   );
