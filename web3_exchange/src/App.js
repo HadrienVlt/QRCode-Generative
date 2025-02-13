@@ -9,7 +9,6 @@ function App() {
   return (
     <div className="App">
         <Navbar />
-        <main><h1>Welcome</h1></main>
         <header>Exchange Swap | AI Cryptocurrencies</header>
         <Footer />
     </div>

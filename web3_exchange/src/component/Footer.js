@@ -4,11 +4,11 @@ import './Footer.css';
 const Footer = () => {
     return (
         <footer className="footer">
-            <div className="footer-brand">MyApp</div>
+            <div className="footer-brand">Ecosystème
         <ul className="footer-ecosysteme">
             <li><a href="/">Ecosystème</a></li>
             <li><a href="/">Transaction</a></li>
-            </ul>
+        </ul></div>
         <ul className="footer-swap">
             <li><a href="/">Swap</a></li>
             <li><a href="/">Acheter des cryptomonnaie</a></li>
