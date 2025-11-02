@@ -1,0 +1,198 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>QRCode Generative</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js">
+
+    </script>
+	</head>
+	<body class="is-preload">
+
+		<!-- Sidebar -->
+			<section id="sidebar">
+				<div class="inner">
+					<nav>
+						<ul>
+							<li><a href="#intro">Welcome on QRCode Generative</a></li>
+							<li><a href="#one">Create your QRCode</a></li>
+							<li><a href="#two">Read your QRCode</a></li>
+							<li><a href="#three">Share your QRCode</a></li>
+						</ul>
+					</nav>
+				</div>
+			</section>
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Intro -->
+					<section id="intro" class="wrapper style1 fullscreen fade-up">
+						<div class="inner">
+							<h1>QRCode Generative</h1>
+							<p>This project is developed to create, read and share QRCode.</p>
+							<p>A Database will be integrated soon </p>
+                                <br><br><br>
+								<a href="#one" class="button scrolly">Learn more</a></li>
+							</ul>
+						</div>
+					</section>
+					<hr>
+				<!-- One -->
+					<section id="one" class="wrapper style2 spotlights">
+						<section>
+							<div class="content">
+								<div class="inner">
+								<h2>Fill your source for generate your QRCode :</h2>
+								
+									<div class="col-12">
+												<select name="demo-category" id="demo-category" onchange="handleChange(event)">
+													<option value="0"> Type of QRCode </option>
+													<option value="1">Link</option>
+													<option value="2">Text</option>
+													<option value="3">E-mail</option>
+													<option value="4">Call</option>
+													<option value="5">SMS</option>
+													<option value="6">V-Card</option>
+													<option value="7">WhatsApp</option>
+													<option value="8">WI-FI</option>
+													<option value="9">PDF</option>
+													<option value="10">App</option>
+													<option value="11">Images</option>
+													<option value="12">Vidéo</option>
+													<option value="13">Social Media</option>
+													<option value="14">Event</option>
+													<option value="15">2D Barcode</option>										
+												</select>
+												<br>											
+													<div id="result"></div>										
+									</div>
+									<br>
+									<input type="text" id="myInput" value="Type your data"></input>
+									<br>
+									<button id="mybutton" onclick="getInputValue()">Generate QR Code</button>
+									<br>
+								<!-- QR Code Display -->
+								<div class="qrcode" id="qrcode"></div>
+									<ul class="actions">
+										<li><a href="generic.html" class="button">Learn more</a></li>
+									</ul>
+								</div>
+							</div>
+						</section>
+					</section>
+					<hr>
+				<!-- Two -->
+					<section id="two" class="wrapper style3 fade-up">
+						<div class="inner">
+						<section>
+									<h2>Read your QRCode</h2>
+									
+									<form method="post" action="#">
+										<div class="row gtr-uniform">
+											<div class="col-4 col-12-small">
+												<input type="radio" id="demo-priority-low" name="demo-priority" value="Start">
+												<label for="demo-priority-low">Start Camera</label>	
+												<video id="webcamVideo" autoplay style="display:none;"></video>									
+											</div>
+
+											<div class="col-4 col-12-small">
+												<input type="radio" id="demo-priority-normal" name="demo-priority" value="Upload">
+												<label for="demo-priority-normal">Upload QRCode Image</label>
+												<input type="file" id="upload_qr" accept="image/*">
+												<br>
+												<img id="qrImage" alt="QRCode" style="display:none;">
+
+											</div>
+											<div class="col-4 col-12-small">
+												<input type="radio" id="demo-priority-high" name="demo-priority" value="Paste">
+												<label for="demo-priority-high">Paste QRCode Image</label>
+											</div>
+											<button type="button" onclick="checkSelection()">Check Selection</button>
+											
+											<div class="col-12">
+												<div id="result" style="color:green; font-size:18px; font-weight:bold;"> </div>
+
+											</div>
+										</div>
+									</form>
+								</section>
+						</div>
+					</section>
+					<hr>
+				<!-- Three -->
+					<section id="three" class="wrapper style1 fade-up">
+						<div class="inner">
+							<h2>Share your QRCode</h2>
+							<p>Phasellus convallis elit id ullamcorper pulvinar. Duis aliquam turpis mauris, eu ultricies erat malesuada quis. Aliquam dapibus, lacus eget hendrerit bibendum, urna est aliquam sem, sit amet imperdiet est velit quis lorem.</p>
+							<div class="split style1">
+								<section>
+									<form method="post" action="#">
+										<div class="fields">
+											<div class="field half">
+												<label for="name">Email from</label>
+												<input type="text" name="name" id="name" />
+											</div>
+											<div class="field half">
+												<label for="email">Email To</label>
+												<input type="text" name="email" id="email" />
+											</div>
+											<div class="field">
+												<label for="message">Message</label>
+												<textarea name="message" id="message" rows="5"></textarea>
+											</div>
+										</div>
+										<ul class="actions">
+											<li><a href="" class="button submit">Send Message</a></li>
+										</ul>
+									</form>
+								</section>
+								<section>
+									<ul class="contact">
+										<li>
+											<h3>Phone</h3>
+											<span>(000) 000-0000</span>
+										</li>
+										<li>
+											<h3>Social</h3>
+											<ul class="icons">
+												<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+												<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
+												<li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+												<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+												<li><a href="#" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+											</ul>
+										</li>
+									</ul>
+								</section>
+							</div>
+						</div>
+					</section>
+			</div>
+			<hr>
+		<!-- Footer -->
+			<footer id="footer" class="wrapper style1-alt">
+				<div class="inner">
+					<ul class="menu">
+						<li>&copy; Aciarea. All rights reserved.</li>
+					</ul>
+				</div>
+			</footer>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+			<script src="assets/js/selecttypeQRCode.js"></script>
+			<script src="assets/js/createQRCode.js"></script>
+			<script src="assets/js/mediadevice.js"></script>
+	</body>
+
+</html>
