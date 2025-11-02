@@ -6,7 +6,7 @@ You can deploy this project locally with VisualStudio or a navigator ! Soon, the
 
 ## 1. Section 1
 
-### In this section, you can see the details of the project.
+### In this section, you can read the details of the project.
    
 ![alt text](/screenshot/1.png)
 
