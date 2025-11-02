@@ -28,7 +28,7 @@ You can choose beetween :
 
 ## 4. Section 4
 
-In this section, you can select the email sender and the email receiver to send your QRCode on the Web !
+In this section, you can select the sender and the receiver to send your QRCode by email on the Web !
 
 ![alt text](/screenshot/4.png)
 
