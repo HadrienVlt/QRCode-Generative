@@ -31,3 +31,8 @@ You can choose beetween :
 In this section, you can select the email sender and the email receiver to send your QRCode on the Web !
 
 ![alt text](/screenshot/4.png)
+
+
+## 
+
+This project has been developed by Aciarea and every commercial used is prohibited ! 
