@@ -1,6 +1,7 @@
 # QRCode Generative
 
 This project is a Website interface developed in HTML/CSS/Javascript to generate, read and share QRCode !
+This web interface permit also to generate .xlxs file that you can read with your 
 
 You can deploy this project locally with VisualStudio or a navigator ! Soon, the project will be deployed as Windows/Linux application on local computer.
 
